@@ -16,6 +16,8 @@ Generated clips and imported footage feed a separate **music-driven editing and 
 
 [Architecture](architecture.md) · [Selected verification](TESTING.md) · [Synthetic export example](media/demo.mp4)
 
+The editing and image-to-image layer grew out of my Kaggle audiovisual work. Related native workflows are documented in [Moorla visual tools](https://github.com/Moorlaa/moorla-visual-tools).
+
 ## My engineering work
 
 - Designed the creative workflow and the local prompt-direction layer, including the prompting specification.
