@@ -1,28 +1,43 @@
-# Selected image to image frames
+# Source footage and processed results
 
-These two composited output frames were extracted losslessly from a private workflow execution on 3 December 2026. They show selected transformations of approved source footage.
+These comparisons make the starting material visible. My contribution is the proprietary music led editing, img2img orchestration, compositing and finishing workflow. Third-party models supply the underlying generation and diffusion processing. Selected images are creative examples; complete video episodes are needed to judge motion and musical timing.
 
-| Asset | Output frame, zero based | Output time | Dimensions |
-| --- | ---: | ---: | --- |
-| [Industrial night scene](../media/selected-img2img-night-road.png) | 439 | 18.2917 s | 1280 × 720 |
-| [Industrial skyline](../media/selected-img2img-forest.png) | 336 | 14.0000 s | 1280 × 720 |
+## Planet sequence
 
-The stills are selected composited results. They are not frame aligned before and after pairs, and they do not establish temporal consistency or musical timing.
+| Before img2img | After processing and finishing |
+| --- | --- |
+| ![Generated planet footage before img2img](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg) | ![Planet scene after proprietary img2img and finishing](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg) |
 
-## Execution evidence
+**Generated footage through Synomorph → proprietary img2img and music led finishing.** Synomorph integrates the external generation service; RealVisXL supplies diffusion processing within my own editing/compositing workflow. The pair uses a recorded source-to-output correspondence, not a pixel-aligned model-input/output benchmark. [Comparison and provenance](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md).
 
-The original Kaggle image processing and editing logic ran on a single Tesla T4 for diffusion. All 73 recorded image to image calls returned changed images, with no inference errors. The resulting 20 second H.264/AAC export contained 480 frames at 1280 × 720 and 24 fps and decoded completely. A compatibility adjustment selected the notebook's existing CPU compression path.
+The source footage was generated through Synomorph, as identified by its creator, Matteo Orlandin. Synomorph integrates an external generation service; the reviewed record does not identify that clip's external model/provider/revision.
 
-This records execution with those inputs. It is separate from the non generative Synomorph renderer checks and from any customer specific video model benchmark.
+The execution log maps decoded source frame 162 at 30 fps (requested source time 5.3863 s) to global output frame 207, excerpt frame 91 at 24 fps. A fresh img2img call occurred at that output point. The final image includes luminance matching, temporal stabilization and compositing. The displayed source is a decode of the recorded source frame, not a recovered pixel-identical preprocessed model tensor. Exact model-input pixel identity was not established. This is separate from the current Mac-port quality work and its visual acceptance.
 
-## Model provenance
+## Forest to industrial scenes
 
-- [RealVisXL V4.0 Lightning](https://huggingface.co/SG161222/RealVisXL_V4.0_Lightning/tree/39b41eff57c9d10c62119590901d6771863b426d), model card revision `39b41eff57c9d10c62119590901d6771863b426d`, OpenRAIL++.
+| Corresponding source | Composited result |
+| --- | --- |
+| ![Forest source corresponding to the skyline result](../media/forest-before-skyline.jpg) | ![Industrial skyline result](../media/selected-img2img-forest.png) |
+
+**Forest → industrial skyline.** Source at approximately 6.00 s; composited output at 14.00 s (frame 336 at 24 fps). Source time is reconstructed from the effective executed editing plan. This is a corresponding-time illustration, not a pixel-aligned input/output pair.
+
+| Corresponding source | Composited result |
+| --- | --- |
+| ![Forest source corresponding to the industrial night result](../media/forest-before-industrial-night.jpg) | ![Industrial night result](../media/selected-img2img-night-road.png) |
+
+**Forest → industrial night scene.** Source at approximately 3.99 s; composited output at 18.29 s (frame 439 at 24 fps). Source time is reconstructed from the effective executed editing plan and corroborated by adjacent untreated output frames. Both results come from the forest source. Filenames are retained for existing links; they are not source-scene descriptions.
+
+## Execution and model provenance
+
+The planet selection belongs to a distinct 21-call RealVisXL V4.0 Lightning img2img study. The forest results belong to a separate 73-call execution on a single Tesla T4, with no recorded inference errors. Its 20-second H.264/AAC output contains 480 frames at 1280 × 720, 24 fps and decodes completely. A compatibility adjustment selected the notebook's existing CPU compression path. These counts are separate from synthetic Synomorph renderer checks and from historical finished excerpts.
+
+- [RealVisXL V4.0 Lightning](https://huggingface.co/SG161222/RealVisXL_V4.0_Lightning/tree/39b41eff57c9d10c62119590901d6771863b426d), revision `39b41eff57c9d10c62119590901d6771863b426d`, OpenRAIL++.
 - [SDXL fp16 VAE fix](https://huggingface.co/madebyollin/sdxl-vae-fp16-fix/tree/207b116dae70ace3637169f1ddd2434b91b3a8cd), revision `207b116dae70ace3637169f1ddd2434b91b3a8cd`, MIT.
 
-Model use restrictions apply. This repository distributes selected output images, not model weights or the private implementation. Rights in original contributions are reserved as described in [Rights](../RIGHTS.md); this is not a blanket claim of exclusive copyright in AI generated content. Source footage, music, prompts and private execution records are not distributed.
+Kaggle was the CUDA GPU hosting environment for these notebook runs. My algorithm, prompt specifications and implementation remain private. Selected source stills are published for this comparison; full source footage, working music, prompts/configuration and execution logs are not distributed. Model use restrictions apply. [Media and implementation rights](../RIGHTS.md).
 
-## Asset identities
+The web source stills are proportionally resized and JPEG encoded, without cropping or added creative treatment. The results are selected composited outputs. The original source and full-resolution result identities are retained privately; the pre-existing public result PNG identities remain:
 
 ```text
 selected-img2img-night-road.png

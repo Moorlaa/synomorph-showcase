@@ -32,10 +32,15 @@ Audio, selected visual material and treatment controls enter my private processi
 
 The public architecture intentionally stops at those responsibilities. It does not disclose prompt text, model settings, analysis rules, editing decisions, transformation logic or implementation code.
 
-The editing and image to image layer grew out of my Kaggle audiovisual work. [Moorla visual tools](https://github.com/Moorlaa/moorla-visual-tools) documents related native interfaces and deployments of that work.
+The editing and image to image layer grew out of my original audiovisual work. [Moorla visual tools](https://github.com/Moorlaa/moorla-visual-tools) documents related native interfaces and deployments of that work.
 
 ## Engineering evidence
 
 This architecture follows the product's development across private implementations: local model integration, provider orchestration and the later React/Python editing system.
 
 [Selected verification](TESTING.md) records fresh export checks against the saved rendering worker. The interface preview uses a labelled synthetic media session.
+
+
+## Selected source/result example
+
+The [planet comparison](docs/selected-frames.md#planet-sequence) follows footage generated through Synomorph into my proprietary img2img and music led finishing path. The external source-generation model/provider is not identified in this record. Kaggle supplied CUDA GPU compute for the recorded notebook img2img run; it is infrastructure context, separate from the algorithm and application architecture.

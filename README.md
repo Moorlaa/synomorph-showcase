@@ -4,28 +4,21 @@
 
 Synomorph is my audiovisual production system for Moorla. I built it around a specific creative workflow: describe the video, develop that direction into a generation prompt, create or import footage, then shape it around the music through my editing and image to image pipeline.
 
-## Original Kaggle motion
+## From generated footage to a finished treatment
 
-[**Watch the selected RealVisXL video excerpts**](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md). These historical outputs come from my earlier Kaggle workflow, using RealVisXL and my own algorithm for music driven editing and audiovisual finishing.
-
-They show the earlier audiovisual work from which the finishing layer developed. Synomorph's generation architecture and synthetic renderer checks are documented separately below.
-
-## Earlier short music video selections
-
-| Architectural transformation | Concert visual treatment |
+| Before img2img | After processing and finishing |
 | --- | --- |
-| [![Architectural transformation](media/selected-original-01.jpg)](media/selected-original-01.mp4) | [![Concert visual treatment](media/selected-original-02.jpg)](media/selected-original-02.mp4) |
-| [Play the 3.08 second excerpt](media/selected-original-01.mp4) | [Play the 3.58 second excerpt](media/selected-original-02.mp4) |
+| ![Generated planet footage before img2img](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg) | ![Planet scene after proprietary img2img and finishing](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg) |
 
-Earlier short selections from the same historical Kaggle / RealVisXL exports, with their original audio and timing. The first shows architectural transformation; the second shows a graphic concert treatment. [Selection and technical scope](docs/selected-excerpts.md).
+**Generated footage through Synomorph → proprietary img2img and music led finishing.** Synomorph integrates the external generation service; RealVisXL supplies diffusion processing within my own editing/compositing workflow. The pair uses a recorded source-to-output correspondence, not a pixel-aligned model-input/output benchmark. [Comparison and provenance](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md).
 
-## Selected image to image frames
+[Two further source/result comparisons](docs/selected-frames.md#forest-to-industrial-scenes) show forest footage transformed into industrial scenes, with reconstructed source-time correspondence clearly labelled.
 
-| Industrial night | Industrial skyline | Alien landscape |
-| --- | --- | --- |
-| ![Selected industrial night scene](media/selected-img2img-night-road.png) | ![Selected industrial skyline](media/selected-img2img-forest.png) | ![Selected alien landscape](media/selected-planet-img2img.jpg) |
+## Original audiovisual work
 
-Selected output frames from my image to image video workflow. Existing footage passes through diffusion processing and the editing pipeline before export. [Earlier frame provenance and verification](docs/selected-frames.md) · [Alien landscape study](docs/selected-excerpts.md#separate-image-to-image-study).
+[Watch three continuous visual excerpts](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md), with original audio and provenance. These historical outputs use RealVisXL and my own algorithm for music led editing and audiovisual finishing. Kaggle supplied CUDA GPU compute for the recorded notebook workflow.
+
+The historical excerpts, later img2img execution records, native port and Synomorph renderer checks have separate histories. [Earlier short selections](docs/selected-excerpts.md) remain available as additional creative examples.
 
 ![Synomorph audio editor preview](media/editor-preview.jpg)
 
@@ -39,7 +32,7 @@ Generated clips and imported footage feed a separate **music driven editing and 
 
 [Architecture](architecture.md) · [Selected verification](TESTING.md) · [Synthetic export example](media/demo.mp4)
 
-The editing and image to image layer grew out of my Kaggle audiovisual work. Related native workflows are documented in [Moorla visual tools](https://github.com/Moorlaa/moorla-visual-tools).
+The editing and image to image layer grew out of my original audiovisual processing work. Related native workflows are documented in [Moorla visual tools](https://github.com/Moorlaa/moorla-visual-tools).
 
 ## My engineering work
 
@@ -63,3 +56,4 @@ The checks verify duration, frame count, encoding and full file decodability. Th
 This showcase presents the product design across Synomorph's development versions. It contains documentation and selected demonstration assets. It does not publish the Synomorph implementation, prompting specification, model configuration, editing methods, working source media or credentials. Historical Kaggle outputs retain their own provenance.
 
 Publishing selected outputs does not grant a licence to proprietary implementation or working materials.
+
