@@ -6,7 +6,7 @@ Synomorph is my audiovisual production system for Moorla. I built it around a sp
 
 ## Original Kaggle motion
 
-[**Watch three original RealVisXL video excerpts**](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md). These historical outputs come from my earlier Kaggle workflow, using RealVisXL and my own algorithm for music driven editing and audiovisual finishing.
+[**Watch the selected RealVisXL video excerpts**](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md). These historical outputs come from my earlier Kaggle workflow, using RealVisXL and my own algorithm for music driven editing and audiovisual finishing.
 
 They show the earlier audiovisual work from which the finishing layer developed. Synomorph's generation architecture and synthetic renderer checks are documented separately below.
 
