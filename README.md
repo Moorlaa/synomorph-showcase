@@ -4,6 +4,10 @@
 
 Synomorph is my audiovisual production system for Moorla. I built it around a specific creative workflow: describe the video, develop that direction into a generation prompt, create or import footage, then shape it around the music through my private editing and image to image pipeline.
 
+## Selected creative work
+
+[TSTYF, completed music film](https://www.youtube.com/watch?v=NgfX6W-jX7w), published on my artist channel, Moorla. This is a finished example of my audiovisual practice. The rendering checks below document software behaviour separately.
+
 ![Synomorph audio editor preview](media/editor-preview.jpg)
 
 *Actual editor interface in a local preview using synthetic media. The preview session is separate from the rendering checks below.*
