@@ -6,7 +6,7 @@ These comparisons make the starting material visible. My contribution is the pro
 
 | Before img2img | After processing and finishing |
 | --- | --- |
-| ![Generated planet footage before img2img](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg) | ![Planet scene after proprietary img2img and finishing](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg) |
+| <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg" alt="Generated planet footage before img2img" width="400"> | <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg" alt="Planet scene after proprietary img2img and finishing" width="400"> |
 
 **Generated footage through Synomorph → proprietary img2img and music led finishing.** Synomorph integrates the external generation service; RealVisXL supplies diffusion processing within my own editing/compositing workflow. The pair uses a recorded source-to-output correspondence, not a pixel-aligned model-input/output benchmark. [Comparison and provenance](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md).
 
@@ -18,13 +18,13 @@ The execution log maps decoded source frame 162 at 30 fps (requested source time
 
 | Corresponding source | Composited result |
 | --- | --- |
-| ![Forest source corresponding to the skyline result](../media/forest-before-skyline.jpg) | ![Industrial skyline result](../media/selected-img2img-forest.png) |
+| <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/forest-before-skyline.jpg" alt="Forest source corresponding to the skyline result" width="400"> | <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-img2img-forest.png" alt="Industrial skyline result" width="400"> |
 
 **Forest → industrial skyline.** Source at approximately 6.00 s; composited output at 14.00 s (frame 336 at 24 fps). Source time is reconstructed from the effective executed editing plan. This is a corresponding-time illustration, not a pixel-aligned input/output pair.
 
 | Corresponding source | Composited result |
 | --- | --- |
-| ![Forest source corresponding to the industrial night result](../media/forest-before-industrial-night.jpg) | ![Industrial night result](../media/selected-img2img-night-road.png) |
+| <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/forest-before-industrial-night.jpg" alt="Forest source corresponding to the industrial night result" width="400"> | <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-img2img-night-road.png" alt="Industrial night result" width="400"> |
 
 **Forest → industrial night scene.** Source at approximately 3.99 s; composited output at 18.29 s (frame 439 at 24 fps). Source time is reconstructed from the effective executed editing plan and corroborated by adjacent untreated output frames. Both results come from the forest source. Filenames are retained for existing links; they are not source-scene descriptions.
 
