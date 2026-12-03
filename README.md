@@ -8,6 +8,14 @@ Synomorph is my audiovisual production system for Moorla. I built it around a sp
 
 [TSTYF, completed music film](https://www.youtube.com/watch?v=NgfX6W-jX7w), published on my artist channel, Moorla. This is a finished example of my audiovisual practice. The rendering checks below document software behaviour separately.
 
+## Selected image to image frames
+
+![Selected industrial night scene](media/selected-img2img-night-road.png)
+
+![Selected transformed forest scene](media/selected-img2img-forest.png)
+
+Selected output frames from my image to image video workflow. Existing footage passes through diffusion processing and the private editing pipeline before export. [Frame provenance and verification](docs/selected-frames.md).
+
 ![Synomorph audio editor preview](media/editor-preview.jpg)
 
 *Actual editor interface in a local preview using synthetic media. The preview session is separate from the rendering checks below.*
