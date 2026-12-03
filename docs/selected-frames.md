@@ -5,7 +5,7 @@ These two composited output frames were extracted losslessly from a private work
 | Asset | Output frame, zero based | Output time | Dimensions |
 | --- | ---: | ---: | --- |
 | [Industrial night scene](../media/selected-img2img-night-road.png) | 439 | 18.2917 s | 1280 × 720 |
-| [Transformed forest scene](../media/selected-img2img-forest.png) | 336 | 14.0000 s | 1280 × 720 |
+| [Industrial skyline](../media/selected-img2img-forest.png) | 336 | 14.0000 s | 1280 × 720 |
 
 The stills are selected composited results. They are not frame aligned before and after pairs, and they do not establish temporal consistency or musical timing.
 
