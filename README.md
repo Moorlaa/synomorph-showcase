@@ -8,13 +8,22 @@ Synomorph is my audiovisual production system for Moorla. I built it around a sp
 
 [TSTYF, completed music film](https://www.youtube.com/watch?v=NgfX6W-jX7w), published on my artist channel, Moorla. This is a finished example of my audiovisual practice. The rendering checks below document software behaviour separately.
 
+## Selected music video excerpts
+
+| Architectural transformation | Concert visual treatment |
+| --- | --- |
+| [![Architectural transformation](media/selected-original-01.jpg)](media/selected-original-01.mp4) | [![Concert visual treatment](media/selected-original-02.jpg)](media/selected-original-02.mp4) |
+| [Play the 3.08 second excerpt](media/selected-original-01.mp4) | [Play the 3.58 second excerpt](media/selected-original-02.mp4) |
+
+Selected passages from my completed exports, with their original audio and timing. The first shows architectural transformation; the second shows a graphic concert treatment. [Selection and technical scope](docs/selected-excerpts.md).
+
 ## Selected image to image frames
 
-![Selected industrial night scene](media/selected-img2img-night-road.png)
+| Industrial night | Industrial skyline | Alien landscape |
+| --- | --- | --- |
+| ![Selected industrial night scene](media/selected-img2img-night-road.png) | ![Selected industrial skyline](media/selected-img2img-forest.png) | ![Selected alien landscape](media/selected-planet-img2img.jpg) |
 
-![Selected industrial skyline](media/selected-img2img-forest.png)
-
-Selected output frames from my image to image video workflow. Existing footage passes through diffusion processing and the private editing pipeline before export. [Frame provenance and verification](docs/selected-frames.md).
+Selected output frames from my image to image video workflow. Existing footage passes through diffusion processing and the private editing pipeline before export. [Earlier frame provenance and verification](docs/selected-frames.md) · [Alien landscape study](docs/selected-excerpts.md#separate-image-to-image-study).
 
 ![Synomorph audio editor preview](media/editor-preview.jpg)
 
