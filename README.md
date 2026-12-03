@@ -8,7 +8,7 @@ Synomorph is my audiovisual production system for Moorla. I built it around a sp
 
 | Before img2img | After processing and finishing |
 | --- | --- |
-| ![Generated planet footage before img2img](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg) | ![Planet scene after proprietary img2img and finishing](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg) |
+| <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg" alt="Generated planet footage before img2img" width="400"> | <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg" alt="Planet scene after proprietary img2img and finishing" width="400"> |
 
 **Generated footage through Synomorph → proprietary img2img and music led finishing.** Synomorph integrates the external generation service; RealVisXL supplies diffusion processing within my own editing/compositing workflow. The pair uses a recorded source-to-output correspondence, not a pixel-aligned model-input/output benchmark. [Comparison and provenance](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md).
 
@@ -20,7 +20,7 @@ Synomorph is my audiovisual production system for Moorla. I built it around a sp
 
 The historical excerpts, later img2img execution records, native port and Synomorph renderer checks have separate histories. [Earlier short selections](docs/selected-excerpts.md) remain available as additional creative examples.
 
-![Synomorph audio editor preview](media/editor-preview.jpg)
+<img src="media/editor-preview.jpg" alt="Synomorph audio editor preview" width="400">
 
 *Actual editor interface in a local preview using synthetic media. The preview session is separate from the rendering checks below.*
 
