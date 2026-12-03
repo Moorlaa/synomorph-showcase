@@ -10,9 +10,9 @@ Synomorph is my audiovisual production system for Moorla. I built it around a sp
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg" alt="Generated planet footage before img2img" width="400"> | <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg" alt="Planet scene after proprietary img2img and finishing" width="400"> |
 
-**Generated footage through Synomorph → proprietary img2img and music led finishing.** Synomorph integrates the external generation service; RealVisXL supplies diffusion processing within my own editing/compositing workflow. The pair uses a recorded source-to-output correspondence, not a pixel-aligned model-input/output benchmark. [Comparison and provenance](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md).
+**Generated footage through Synomorph → proprietary img2img and music led finishing.** Synomorph integrates the external generation service; RealVisXL supplies diffusion processing within my own editing/compositing workflow. The pair follows the recorded correspondence between source and output frames. It is a creative comparison; exact pixel alignment between model input and output is not established. [Comparison and provenance](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md).
 
-[Two further source/result comparisons](docs/selected-frames.md#forest-to-industrial-scenes) show forest footage transformed into industrial scenes, with reconstructed source-time correspondence clearly labelled.
+[Two further source/result comparisons](docs/selected-frames.md#forest-to-industrial-scenes) show forest footage transformed into industrial scenes, with reconstructed correspondence in source time clearly labelled.
 
 ## Original audiovisual work
 
@@ -45,9 +45,9 @@ The editing and image to image layer grew out of my original audiovisual process
 
 ## Recorded renderer checks
 
-The **3 December 2026** record reports **5.000, 10.000 and 15.000 second H.264/AAC exports at 1280 × 720 and 24 fps**, with 120, 240 and 360 frames and complete decoding. Missing audio, corrupt video and empty selections were rejected. These checks used synthetic video test charts and a synthesized soundtrack through the saved non generative rendering path.
+The **3 December 2026** record reports **H.264/AAC exports lasting 5.000, 10.000 and 15.000 seconds at 1280 × 720 and 24 fps**, with 120, 240 and 360 frames and complete decoding. Missing audio, corrupt video and empty selections were rejected. These checks used synthetic video test charts and a synthesized soundtrack through the saved rendering path with generation disabled.
 
-The earlier **27 November 2026** record includes an **8.000 second H.264/AAC export at 1280 × 720 and 24 fps** from synthetic audio and two synthetic test clips. A separate trim from 2 to 5 seconds produced the requested **3.000 second output**. Both files decoded completely without errors. The [eight second synthetic export](media/demo.mp4) remains available as that dated renderer example.
+The earlier **27 November 2026** record includes an **H.264/AAC export lasting 8.000 seconds at 1280 × 720 and 24 fps** from synthetic audio and two synthetic test clips. A separate trim from 2 to 5 seconds produced the requested **3.000 second output**. Both files decoded completely without errors. The [synthetic export lasting eight seconds](media/demo.mp4) remains available as that dated renderer example.
 
 The checks verify duration, frame count, encoding and full file decodability. They are separate from creative output selection and from generative model quality or deployment benchmarks. [Full dated record](TESTING.md).
 
