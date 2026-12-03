@@ -12,7 +12,7 @@ Synomorph is my audiovisual production system for Moorla. I built it around a sp
 
 ![Selected industrial night scene](media/selected-img2img-night-road.png)
 
-![Selected transformed forest scene](media/selected-img2img-forest.png)
+![Selected industrial skyline](media/selected-img2img-forest.png)
 
 Selected output frames from my image to image video workflow. Existing footage passes through diffusion processing and the private editing pipeline before export. [Frame provenance and verification](docs/selected-frames.md).
 
