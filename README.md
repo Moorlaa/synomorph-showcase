@@ -10,10 +10,6 @@ Synomorph is my audiovisual production system for Moorla. I built it around a sp
 
 They show the earlier audiovisual work from which the finishing layer developed. Synomorph's generation architecture and synthetic renderer checks are documented separately below.
 
-## Selected creative work
-
-[TSTYF, completed music film](https://www.youtube.com/watch?v=NgfX6W-jX7w), published on my artist channel, Moorla. This is a finished example of my audiovisual practice. The rendering checks below document software behaviour separately.
-
 ## Earlier short music video selections
 
 | Architectural transformation | Concert visual treatment |
