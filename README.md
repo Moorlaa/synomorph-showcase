@@ -6,13 +6,13 @@
 
 When I sing a line, I can hear where the image should change. I built **Synomorph** to choose that moment in my own music videos as Moorla. I can select a passage of the song, try a different look on the same shot and play the cut against the vocal.
 
-[**View the project slide**](docs/Synomorph.pdf) · [Compare three scenes](docs/selected-frames.md) · [Watch earlier edits with sound](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md)
+[**View the project slide**](docs/Synomorph.pdf) · [Compare three scenes](docs/selected-frames.md) · [Watch earlier notebook edits with sound](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md)
 
 ## From generated footage to a finished treatment
 
 | Generated footage | After processing and compositing |
 | --- | --- |
-| [![Source landscape with two planets](media/planet-before.jpg)](docs/selected-frames.md) | [![Towers appear along the horizon](media/selected-planet-img2img.jpg)](docs/selected-frames.md) |
+| [<img src="media/planet-before.jpg" alt="Source landscape with two planets" width="390">](docs/selected-frames.md) | [<img src="media/selected-planet-img2img.jpg" alt="Towers appear along the horizon" width="390">](docs/selected-frames.md) |
 
 Look at the horizon. Towers appear where the original landscape was empty. Both frames come from the same scene. An external service generated the source footage. I used RealVisXL to redraw images and my editor to combine and time them.
 
