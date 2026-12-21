@@ -1,6 +1,10 @@
-# Synomorph
+<a name="synomorph"></a>
 
-I built Synomorph for my songs as Moorla. A clip can look right on its own and still feel wrong against a vocal. I wanted to work on the footage and the timing of the cut together.
+<img src="docs/synomorph.png" alt="Synomorph. Generative video editing." width="100%">
+
+# How I cut generated footage to my vocals
+
+When I sing a line, I can hear where the image should change. I built **Synomorph** to choose that moment in my own music videos as Moorla. I can select a passage of the song, try a different look on the same shot and play the cut against the vocal.
 
 [**View the project slide**](docs/Synomorph.pdf) · [Compare three scenes](docs/selected-frames.md) · [Watch earlier edits with sound](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md)
 
@@ -10,11 +14,13 @@ I built Synomorph for my songs as Moorla. A clip can look right on its own and s
 | --- | --- |
 | [![Source landscape with two planets](media/planet-before.jpg)](docs/selected-frames.md) | [![Towers appear along the horizon](media/selected-planet-img2img.jpg)](docs/selected-frames.md) |
 
-The two frames come from the same scene. I used an external service for the source footage and RealVisXL in my own editing and compositing work. [Frame record](docs/selected-frames.md) · [Forest to industrial scenes](docs/selected-frames.md#forest-to-industrial-scenes)
+Look at the horizon. Towers appear where the original landscape was empty. Both frames come from the same scene. An external service generated the source footage. I used RealVisXL to redraw images and my editor to combine and time them.
+
+[Frame record](docs/selected-frames.md) · [Forest to industrial scenes](docs/selected-frames.md#forest-to-industrial-scenes)
 
 ## My engineering work
 
-I designed the creative workflow, integrated video generation services and built the tools for selecting a passage, directing the visual treatment and previewing the edit. The editor works with generated clips and imported footage.
+I designed the editing workflow, integrated the video generation services and built the controls for selecting clips, changing their appearance and previewing the result against a song. I can also import footage I already have. [How the parts fit together](architecture.md)
 
 <img src="media/editor-preview.jpg" alt="Synomorph editor with waveform and clip controls, shown with synthetic media" width="640">
 
@@ -22,7 +28,7 @@ I designed the creative workflow, integrated video generation services and built
 
 ## Recorded renderer checks
 
-I rendered synthetic video and audio for 5, 10 and 15 seconds at 24 frames per second. The three files decoded in full with **120, 240 and 360 frames**. I also checked how the editor handled missing audio, a damaged video and an empty selection. It rejected each one.
+I tested the exporter with synthetic video and audio for 5, 10 and 15 seconds at 24 frames per second. The three files decoded in full with **120, 240 and 360 frames**. I also checked how the editor handled missing audio, a damaged video and an empty selection. It rejected each one. These checks cover file handling and timing. The scenes above show the separate creative work.
 
 [Renderer checks](TESTING.md) · [Eight-second test export](media/demo.mp4) · [Earlier selections](docs/selected-excerpts.md) · [Native video tools](https://github.com/Moorlaa/moorla-visual-tools)
 
